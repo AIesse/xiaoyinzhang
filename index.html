@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>小印章 · 一分钟，做一枚自己的印章</title>
+<meta name="description" content="小印章微信小程序：姓名章、藏书章、书画闲章、教师批改章、孩子奖励章。方圆章形、白文朱文、五种印泥色、九款字体，导出高清透明底，直接贴到书画和照片上。">
+<meta property="og:title" content="小印章 · 一分钟，做一枚自己的印章">
+<meta property="og:description" content="姓名章、藏书章、闲章，免费做，高清透明底导出。微信搜一搜「小印章」">
+<meta property="og:image" content="assets/shot-home.jpg">
+<link rel="icon" href="assets/logo.jpg">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#F7F0E1; color:#3A2E22; font-family:"Songti SC","STSong","SimSun",serif; line-height:1.7; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
+  header { text-align:center; padding:72px 24px 40px; }
+  header img.logo { width:104px; height:104px; border-radius:24px; box-shadow:0 10px 30px rgba(120,90,60,.25); }
+  h1 { font-size:52px; letter-spacing:.18em; margin:22px 0 6px; font-weight:700; }
+  .slogan { font-size:24px; color:#5A3C28; letter-spacing:.06em; }
+  .sub { color:#8A7A63; margin-top:8px; font-size:16px; }
+  .cta { display:inline-block; margin-top:30px; background:#C73E2C; color:#FFF7EA; font-size:19px;
+         padding:14px 38px; border-radius:999px; letter-spacing:.08em; box-shadow:0 8px 22px rgba(199,62,44,.35); }
+  .cta small { display:block; font-size:13px; opacity:.85; letter-spacing:.04em; margin-top:2px; }
+  section { padding:44px 0; }
+  h2 { text-align:center; font-size:30px; letter-spacing:.14em; margin-bottom:8px; }
+  .rule { width:64px; height:2px; background:#C73E2C; margin:14px auto 34px; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:22px; }
+  .shots figure { text-align:center; }
+  .shots img { width:100%; border-radius:18px; box-shadow:0 12px 32px rgba(120,90,60,.20); }
+  .shots figcaption { margin-top:12px; color:#5A3C28; font-size:16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+  .card { background:#FFFDF6; border:1px solid #EDE2CC; border-radius:20px; padding:26px 24px; }
+  .card h3 { font-size:20px; color:#C73E2C; letter-spacing:.08em; margin-bottom:8px; }
+  .card p { color:#5A3C28; font-size:15.5px; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; text-align:center; }
+  .steps .n { width:44px; height:44px; line-height:44px; margin:0 auto 12px; border-radius:50%;
+              background:#C73E2C; color:#FFF7EA; font-size:20px; }
+  .steps p { color:#5A3C28; font-size:15.5px; }
+  .price { text-align:center; color:#5A3C28; font-size:16.5px; max-width:760px; margin:0 auto; }
+  .price b { color:#C73E2C; }
+  footer { text-align:center; padding:44px 24px 60px; color:#8A7A63; font-size:14px; }
+  footer .seal { display:inline-block; border:2px solid #C73E2C; color:#C73E2C; border-radius:8px;
+                 padding:4px 12px; letter-spacing:.3em; margin-bottom:16px; font-size:16px; }
+  @media (max-width:640px){ h1{font-size:40px} .slogan{font-size:20px} header{padding-top:48px} }
+</style>
+</head>
+<body>
+<header>
+  <img class="logo" src="assets/logo.jpg" alt="小印章">
+  <h1>小印章</h1>
+  <div class="slogan">一分钟，做一枚自己的印章</div>
+  <div class="sub">姓名章 · 藏书章 · 书画闲章 · 教师批改章 · 孩子奖励章</div>
+  <div class="cta">微信搜一搜「小印章」<small>打开小程序，免费做章</small></div>
+</header>
+
+<div class="wrap">
+<section>
+  <h2>长这样</h2><div class="rule"></div>
+  <div class="shots">
+    <figure><img src="assets/shot-home.jpg" alt="小印章首页"><figcaption>六个场景，点开就做</figcaption></figure>
+    <figure><img src="assets/shot-editor.jpg" alt="小印章编辑器"><figcaption>章形、字体、印泥色随手换</figcaption></figure>
+    <figure><img src="assets/shot-stamp.jpg" alt="照片盖章"><figcaption>照片盖章，贴到你的照片上</figcaption></figure>
+    <figure><img src="assets/shot-mine.jpg" alt="我的印章"><figcaption>做好的章都收在这里</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2>能做什么</h2><div class="rule"></div>
+  <div class="grid">
+    <div class="card"><h3>八种章形</h3><p>方章、圆章、长方章、长闲章、椭圆章、瓦当章、随形章、心形章，白文朱文都能选，朱文内框细线可开关。</p></div>
+    <div class="card"><h3>九款字体</h3><p>宋体、楷体、隶书、小篆、黑体、毛笔楷、行书、龙藏体、小薇体。落款用小篆，批改用楷体，各取所需。</p></div>
+    <div class="card"><h3>五种印泥色</h3><p>朱砂红、黛蓝、墨黑、赭石、松绿，带斑驳纹理，盖出来有印泥的质感，不是冷冰冰的贴纸。</p></div>
+    <div class="card"><h3>高清透明底</h3><p>导出 1200px 透明底 PNG，直接贴到书画、照片、贺卡上，边缘干净，不带白边。</p></div>
+    <div class="card"><h3>照片盖章</h3><p>选一张照片，把做好的章盖上去，位置大小都能调，保存分享一步到位。</p></div>
+    <div class="card"><h3>节日祝福章</h3><p>圣诞、元旦、春节……节日横幅和祝福词跟着日子换，平安喜乐、顺遂无忧随手盖。</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>三步做好</h2><div class="rule"></div>
+  <div class="steps">
+    <div><div class="n">一</div><p>选场景，输入你的名字或祝福词</p></div>
+    <div><div class="n">二</div><p>换章形、字体、印泥色，实时预览</p></div>
+    <div><div class="n">三</div><p>保存高清透明版，贴到书画和照片上</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>怎么收费</h2><div class="rule"></div>
+  <p class="price">做章和免费保存<b>不要钱</b>。高清透明版看一条广告免费保存，也可以分享给好友得额度；<br>
+  不想看广告，会员卡日卡 ¥1.9、周卡 ¥4.9、月卡 ¥9.9、年卡 ¥39，全站免广告、不限次保存。</p>
+</section>
+</div>
+
+<footer>
+  <div class="seal">小印章</div>
+  <p>微信搜一搜「小印章」，一分钟做一枚自己的印章。</p>
+  <p style="margin-top:10px">本工具生成的印章仅供个人文创、书画落款等用途，不具有法律效力，不可用于仿制公章及票据印章。</p>
+</footer>
+</body>
+</html>
